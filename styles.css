@@ -8,6 +8,8 @@ body {
 }
 .container {
     min-height: 100vh;
+    display: flex;
+    flex-direction: column;
 }
 .header,
 .footer {
@@ -20,7 +22,8 @@ body {
     background: #444;
     color: white;
     padding: 15px;
-
+    display: flex;
+    justify-content: center;
     gap: 15px;
 }
 .nav a {
@@ -31,6 +34,9 @@ body {
 .main {
     padding: 20px;
     gap: 20px;
+    display: flex;
+    justify-content: center;
+    flex:auto;
 }
 .sidebar {
     background: #f4f4f4;
@@ -41,13 +47,19 @@ body {
     background: #ddd;
     padding: 20px;
     gap: 20px;
+    display: flex;
+    flex-direction: column;
+    flex-grow: 2;
 }
 .section {
     background: white;
     padding: 20px;
     box-shadow: 0 0 5px rgba(0, 0, 0, 0.1);
+    flex: auto;
 }
 .card-container {
+    display: flex;
+    flex-wrap: wrap;
     gap: 15px;
     width: 100%;
 }
@@ -55,7 +67,9 @@ body {
     background: white;
     padding: 15px;
     box-shadow: 0 0 5px rgba(0, 0, 0, 0.1);
-    text-align: center;
+    display: flex;
+    justify-content: center;
+    flex-basis: calc((100% - 40px)/3);
 }
 .footer {
     margin-top: 20px;
